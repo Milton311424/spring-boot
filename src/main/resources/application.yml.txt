@@ -1,0 +1,8 @@
+app:
+  candidate:
+    name: "Arumai Stalin Milton R"
+    regNo: "22BIT0677"
+    email: "stalinarumai.milton1234@gmail.com"
+
+  urls:
+    generateWebhook: "https://bfhldevapigw.healthrx.co.in/hiring/generateWebhook/JAVA"
